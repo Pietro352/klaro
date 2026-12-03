@@ -1,4 +1,4 @@
-# Klaro AI — Intelligenza artificiale
+# Klaro AI
 
 > Applicazione web di chat AI **single-file** (HTML + CSS + JS), in italiano, con generazione di immagini, spazi di lavoro dedicati, cronologia conversazioni e integrazioni esterne.
 
